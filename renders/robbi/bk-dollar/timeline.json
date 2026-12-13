@@ -1444,7 +1444,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "night"
+    "time": "night",
+    "calendar": "OCT 2009"
    },
    "chars": [
     {
@@ -1679,7 +1680,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "day"
+    "time": "day",
+    "calendar": "OCT 2009"
    },
    "cam": [
     {
@@ -1916,7 +1918,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "night"
+    "time": "night",
+    "calendar": "OCT 2009"
    },
    "cam": [
     {
@@ -3808,7 +3811,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "day"
+    "time": "day",
+    "calendar": "NOV 2009"
    },
    "cam": [
     {
@@ -4099,7 +4103,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "night"
+    "time": "night",
+    "calendar": "NOV 2009"
    },
    "cam": [
     {
@@ -4326,7 +4331,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "day"
+    "time": "day",
+    "calendar": "MAY 2010"
    },
    "cam": [
     {
@@ -4382,7 +4388,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "day"
+    "time": "day",
+    "calendar": "MAY 2010"
    },
    "cam": [
     {
@@ -5214,7 +5221,8 @@
    "type": "scene",
    "set": {
     "kind": "office",
-    "time": "day"
+    "time": "day",
+    "calendar": "APR 2011"
    },
    "cam": [
     {
@@ -6121,6 +6129,5 @@
     115
    ]
   }
- ],
- "soundtrack": "audio/soundtrack.wav"
+ ]
 }

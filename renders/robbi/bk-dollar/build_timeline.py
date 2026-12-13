@@ -451,6 +451,11 @@ for idx, ((ids, spec), a, b) in enumerate(zip(order, starts, ends)):
     s["layers"] = layers + layers2
     if "text_" in s:
         s["text"] = s.pop("text_")
+    st = s.get("set") or {}
+    if s.get("type", "scene") == "scene" and st.get("kind") == "office" and not st.get("calendar"):
+        st["calendar"] = {"2": "OCT 2009", "3": "OCT 2009", "4": "NOV 2009",
+                          "5": "MAY 2010", "6": "APR 2010", "7": "APR 2011"}.get(ids[0][1:2], "2009")
+        s["set"] = st
     s.setdefault("cam", cam(960, 550, 1.0, 1.06, max(1.2, dur)))
     for L in s["layers"]:
         if L.get("counter") and not L["counter"].get("dur"):
