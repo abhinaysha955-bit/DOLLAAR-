@@ -1,0 +1,478 @@
+{
+ "title": "The Dollar Burger: How Burger King's Cheapest Sandwich Broke Its Own Owners",
+ "sources": [
+  "https://law.justia.com/cases/federal/district-courts/florida/flsdce/1:2009cv23435/347014/127/",
+  "https://www.nrn.com/restaurant-franchising/bk-settles-with-franchisees-over-value-menu",
+  "https://www.reuters.com/article/us-burgerking-idUSTRE73H5F220110418/"
+ ],
+ "voices": {
+  "narrator": "pNInz6obpgDQGcFmaJgB"
+ },
+ "model": "eleven_multilingual_v2",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Two patties. Two slices of cheese. One dollar."
+  },
+  {
+   "id": "h0a",
+   "text": "Burger King has sold burgers since the nineteen fifties."
+  },
+  {
+   "id": "h0b",
+   "text": "It had been through recessions before."
+  },
+  {
+   "id": "h0c",
+   "text": "But not one like this."
+  },
+  {
+   "id": "h2",
+   "text": "In October 2009, Burger King told its restaurants to sell it for no more than that."
+  },
+  {
+   "id": "h3",
+   "text": "Not a coupon. Not a weekend promotion."
+  },
+  {
+   "id": "h4",
+   "text": "A price, on the menu, every day."
+  },
+  {
+   "id": "h5",
+   "text": "It was the loudest number in fast food."
+  },
+  {
+   "id": "h6",
+   "text": "And it arrived at the worst possible moment."
+  },
+  {
+   "id": "h7",
+   "text": "The economy had just fallen apart."
+  },
+  {
+   "id": "h8",
+   "text": "Millions of people were counting every dollar they spent."
+  },
+  {
+   "id": "h9",
+   "text": "So cheap stopped being a promotion."
+  },
+  {
+   "id": "h10",
+   "text": "Cheap became the whole menu."
+  },
+  {
+   "id": "h11",
+   "text": "McDonald's had a dollar menu."
+  },
+  {
+   "id": "h12",
+   "text": "Wendy's had one too."
+  },
+  {
+   "id": "h13",
+   "text": "Every chain was cutting price."
+  },
+  {
+   "id": "h14",
+   "text": "Burger King went lower than anybody."
+  },
+  {
+   "id": "h15",
+   "text": "A double cheeseburger. One dollar."
+  },
+  {
+   "id": "c2a",
+   "text": "Here is the strange part."
+  },
+  {
+   "id": "c2b",
+   "text": "The people selling that burger did not decide its price."
+  },
+  {
+   "id": "c2c",
+   "text": "Almost every Burger King is a franchise."
+  },
+  {
+   "id": "c2c1",
+   "text": "The agreement runs for decades."
+  },
+  {
+   "id": "c2c2",
+   "text": "Remodels on the brand schedule."
+  },
+  {
+   "id": "c2c3",
+   "text": "Hours the brand chooses."
+  },
+  {
+   "id": "c2c4",
+   "text": "Supplies from approved sellers."
+  },
+  {
+   "id": "c2c5",
+   "text": "Every one of those costs money."
+  },
+  {
+   "id": "c2c6",
+   "text": "And none of it is negotiable at the counter."
+  },
+  {
+   "id": "c2d",
+   "text": "A family, or a small company, owns the restaurant."
+  },
+  {
+   "id": "c2e",
+   "text": "They hire the crew."
+  },
+  {
+   "id": "c2f",
+   "text": "They buy the beef."
+  },
+  {
+   "id": "c2g",
+   "text": "They pay the electric bill."
+  },
+  {
+   "id": "c2h",
+   "text": "And they pay Burger King for the name."
+  },
+  {
+   "id": "c2i",
+   "text": "A royalty on every sale."
+  },
+  {
+   "id": "c2j",
+   "text": "A payment into the advertising fund."
+  },
+  {
+   "id": "c2k",
+   "text": "Rent, when the company owns the land."
+  },
+  {
+   "id": "c2l",
+   "text": "So when headquarters advertises a one dollar burger,"
+  },
+  {
+   "id": "c2m",
+   "text": "the promise is made by somebody else."
+  },
+  {
+   "id": "c2n",
+   "text": "And somebody else has to keep it."
+  },
+  {
+   "id": "c2o",
+   "text": "The owners said the sandwich cost them a dime or more than it sold for."
+  },
+  {
+   "id": "c2p",
+   "text": "A dime is nothing."
+  },
+  {
+   "id": "c2q",
+   "text": "Until you sell four hundred of them on a Saturday."
+  },
+  {
+   "id": "c2r",
+   "text": "That is forty dollars."
+  },
+  {
+   "id": "c2s",
+   "text": "Forty dollars is not a disaster."
+  },
+  {
+   "id": "c2t",
+   "text": "But it is not one Saturday."
+  },
+  {
+   "id": "c2u",
+   "text": "It is every Saturday."
+  },
+  {
+   "id": "c2v",
+   "text": "And the line at the drive-thru does not slow down."
+  },
+  {
+   "id": "c2w",
+   "text": "The busier the store, the more it loses."
+  },
+  {
+   "id": "c3a",
+   "text": "So why advertise it at all?"
+  },
+  {
+   "id": "c3b",
+   "text": "Because the burger is not the business."
+  },
+  {
+   "id": "c3c",
+   "text": "The burger is the door."
+  },
+  {
+   "id": "c3d",
+   "text": "The door is cheap."
+  },
+  {
+   "id": "c3d1",
+   "text": "The drive-thru is a machine."
+  },
+  {
+   "id": "c3d2",
+   "text": "Every car has to clear the window in seconds."
+  },
+  {
+   "id": "c3e",
+   "text": "What is behind the door is not."
+  },
+  {
+   "id": "c3f",
+   "text": "Fries. A drink. A second sandwich."
+  },
+  {
+   "id": "c3g",
+   "text": "The tray is where the money is."
+  },
+  {
+   "id": "c3h",
+   "text": "A dollar burger and a two dollar drink"
+  },
+  {
+   "id": "c3i",
+   "text": "is a three dollar sale with a real margin."
+  },
+  {
+   "id": "c3j",
+   "text": "That was the bet."
+  },
+  {
+   "id": "c3k",
+   "text": "Sell the cheap thing."
+  },
+  {
+   "id": "c3l",
+   "text": "Hope the customer buys the rest."
+  },
+  {
+   "id": "c3m",
+   "text": "Hope the line keeps moving."
+  },
+  {
+   "id": "c3n",
+   "text": "Hope is not a business plan."
+  },
+  {
+   "id": "c4a",
+   "text": "On November tenth, 2009, the hope ran out."
+  },
+  {
+   "id": "c4b",
+   "text": "The National Franchisee Association,"
+  },
+  {
+   "id": "c4b1",
+   "text": "It was filed as a class action,"
+  },
+  {
+   "id": "c4b2",
+   "text": "on behalf of owners across the country."
+  },
+  {
+   "id": "c4c",
+   "text": "a group speaking for most of the owners,"
+  },
+  {
+   "id": "c4d",
+   "text": "sued Burger King in federal court in Miami."
+  },
+  {
+   "id": "c4e",
+   "text": "Case zero nine, civil two three four three five."
+  },
+  {
+   "id": "c4f",
+   "text": "Their argument had two halves."
+  },
+  {
+   "id": "c4g",
+   "text": "First, the contract never gave headquarters the right to set our prices."
+  },
+  {
+   "id": "c4h",
+   "text": "Second, even if it did, using that right to force a loss was bad faith."
+  },
+  {
+   "id": "c4i",
+   "text": "The company disagreed."
+  },
+  {
+   "id": "c4j",
+   "text": "A franchise is a contract."
+  },
+  {
+   "id": "c4k",
+   "text": "The contract says what the brand may do."
+  },
+  {
+   "id": "c4l",
+   "text": "The owners said the contract was being used against them."
+  },
+  {
+   "id": "c5a",
+   "text": "In May 2010, the judge answered the first half."
+  },
+  {
+   "id": "c5b",
+   "text": "The franchise agreement did give Burger King the power"
+  },
+  {
+   "id": "c5b1",
+   "text": "The judge read the contracts."
+  },
+  {
+   "id": "c5b2",
+   "text": "Section five gave the company the right to set maximum prices."
+  },
+  {
+   "id": "c5c",
+   "text": "to set a maximum price for items on its value menu."
+  },
+  {
+   "id": "c5d",
+   "text": "Even if that price was below cost."
+  },
+  {
+   "id": "c5e",
+   "text": "In November 2010, the rest of the case was dismissed."
+  },
+  {
+   "id": "c5f",
+   "text": "The owners had lost in court."
+  },
+  {
+   "id": "c5g",
+   "text": "But the price had already moved."
+  },
+  {
+   "id": "c6a",
+   "text": "In April 2010, Burger King stopped requiring one dollar."
+  },
+  {
+   "id": "c6b",
+   "text": "The maximum became a dollar twenty nine."
+  },
+  {
+   "id": "c6c",
+   "text": "And a new sandwich appeared on the menu."
+  },
+  {
+   "id": "c6d",
+   "text": "The Buck Double."
+  },
+  {
+   "id": "c6d1",
+   "text": "The same sandwich, with less cheese to pay for."
+  },
+  {
+   "id": "c6d2",
+   "text": "Same price. Fewer ingredients."
+  },
+  {
+   "id": "c6e",
+   "text": "Same burger. One slice of cheese instead of two."
+  },
+  {
+   "id": "c6f",
+   "text": "One dollar."
+  },
+  {
+   "id": "c6g",
+   "text": "The number had not changed."
+  },
+  {
+   "id": "c6h",
+   "text": "The sandwich had."
+  },
+  {
+   "id": "c7a",
+   "text": "In April 2011, the two sides settled."
+  },
+  {
+   "id": "c7b",
+   "text": "The lawsuit was dropped."
+  },
+  {
+   "id": "c7b1",
+   "text": "The settlement changed the process, not the arithmetic."
+  },
+  {
+   "id": "c7b2",
+   "text": "Owners would get a vote on the next value item."
+  },
+  {
+   "id": "c7c",
+   "text": "The new policy gave the owners a vote"
+  },
+  {
+   "id": "c7d",
+   "text": "on what goes on the value menu, and for how long."
+  },
+  {
+   "id": "c7e",
+   "text": "Not the price of everything."
+  },
+  {
+   "id": "c7f",
+   "text": "A voice in the room."
+  },
+  {
+   "id": "c7g",
+   "text": "Burger King had changed hands by then."
+  },
+  {
+   "id": "c7h",
+   "text": "A private equity firm had bought the company in 2010."
+  },
+  {
+   "id": "c7i",
+   "text": "New owners. Same contracts."
+  },
+  {
+   "id": "c8a",
+   "text": "So the next time a number looks too good,"
+  },
+  {
+   "id": "c8b",
+   "text": "look at who is standing behind it."
+  },
+  {
+   "id": "c8c",
+   "text": "A price is never just a price."
+  },
+  {
+   "id": "c8c1",
+   "text": "Every discount is a transfer."
+  },
+  {
+   "id": "c8c2",
+   "text": "Someone signs for it."
+  },
+  {
+   "id": "c8d",
+   "text": "It is a promise somebody has to keep."
+  },
+  {
+   "id": "c8e",
+   "text": "That is what a dollar burger really costs."
+  },
+  {
+   "id": "c8f",
+   "text": "Not a dollar."
+  },
+  {
+   "id": "c8g",
+   "text": "A deal."
+  }
+ ]
+}

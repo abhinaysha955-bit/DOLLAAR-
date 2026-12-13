@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Dollar Burger — Money on Air TV</title>
+<style>
+  :root{
+    --paper:#f4efe2; --ink:#1b1410; --red:#e0342c; --gold:#f4c64a;
+    --brown:#6b5a46; --rule:rgba(27,20,16,.16);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif; line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 20% 8%, rgba(244,198,74,.16), transparent 55%),
+      radial-gradient(circle at 85% 82%, rgba(224,52,44,.08), transparent 50%);
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:26px 18px 60px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:20px;
+    display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px}
+  .kicker{font-family:ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--red);font-weight:700}
+  h1{font-size:clamp(32px,7vw,62px);line-height:.98;margin:6px 0 0;font-weight:700;letter-spacing:-.02em}
+  h1 em{font-style:italic;color:var(--red)}
+  .meta{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--brown);
+    margin-left:auto;text-align:right;letter-spacing:.06em}
+  .meta b{color:var(--ink)}
+  .player{position:relative;background:#1b1410;border:2px solid var(--ink);
+    box-shadow:8px 8px 0 rgba(244,198,74,.45)}
+  video{display:block;width:100%;height:auto;background:#1b1410;aspect-ratio:16/9}
+  .unmute{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);
+    background:rgba(224,52,44,.95);color:#fff;border:0;cursor:pointer;
+    font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.14em;
+    text-transform:uppercase;padding:15px 22px;box-shadow:0 4px 18px rgba(0,0,0,.45)}
+  .unmute[hidden]{display:none}
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+    font-family:ui-monospace,Menlo,monospace;font-size:12.5px;padding:10px 12px;
+    background:var(--ink);color:var(--paper)}
+  .bar .t{color:var(--gold);font-variant-numeric:tabular-nums}
+  .bar button{font:inherit;letter-spacing:.14em;text-transform:uppercase;
+    background:#c2261f;color:#fff;border:0;padding:7px 12px;cursor:pointer}
+  .bar button:hover{background:var(--gold);color:var(--ink)}
+  .bar .now{opacity:.85;flex:1;min-width:8em}
+  .save{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0 0}
+  .save a.primary{background:var(--red);color:#fff;text-decoration:none;padding:13px 18px;
+    font-family:ui-monospace,Menlo,monospace;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+  .save a.primary:hover{background:var(--ink)}
+  .save a.ghost{color:var(--red);font-family:ui-monospace,Menlo,monospace;font-size:12px}
+  .save .hint{flex-basis:100%;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;
+    color:var(--brown);line-height:1.6}
+  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:26px}
+  @media (max-width:820px){.grid{grid-template-columns:1fr}.meta{margin-left:0;text-align:left}}
+  h2{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--brown);margin:0 0 10px;
+    border-bottom:1px solid var(--rule);padding-bottom:6px}
+  ol.ch{margin:0;padding:0;list-style:none;counter-reset:c}
+  ol.ch li{counter-increment:c;border-bottom:1px dashed var(--rule)}
+  ol.ch button{width:100%;display:flex;gap:12px;align-items:baseline;text-align:left;
+    background:none;border:0;padding:10px 2px;cursor:pointer;font:inherit;color:inherit}
+  ol.ch button::before{content:counter(c,decimal-leading-zero);font-family:ui-monospace,Menlo,monospace;
+    font-size:11.5px;color:var(--gold);min-width:2.2em}
+  ol.ch button .n{flex:1}
+  ol.ch button .at{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--brown)}
+  ol.ch button:hover .n{color:var(--red)}
+  ol.ch button[aria-current="true"] .n{color:var(--red);font-style:italic}
+  p{margin:0 0 10px;font-size:15.5px}
+  .note{font-family:ui-monospace,Menlo,monospace;font-size:12px;line-height:1.65;color:var(--brown)}
+  .note b{color:var(--ink)}
+  .stamp{display:inline-block;margin-top:14px;padding:6px 10px;border:2px solid var(--red);
+    color:var(--red);font-family:ui-monospace,Menlo,monospace;font-size:10.5px;
+    letter-spacing:.16em;text-transform:uppercase;transform:rotate(-1.5deg)}
+  footer{margin-top:34px;border-top:2px solid var(--ink);padding-top:12px;
+    font-family:ui-monospace,Menlo,monospace;font-size:11px;color:var(--brown);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <div class="kicker">Money on Air TV &middot; The Income Report</div>
+      <h1>The <em>Dollar</em> Burger</h1>
+    </div>
+    <div class="meta">
+      <b>5:06</b> &middot; 8 chapters<br>
+      1920&times;1080 &middot; 30 fps
+    </div>
+  </header>
+
+  <div class="player">
+    <video id="film" controls preload="metadata" playsinline autoplay muted
+      poster="renders/robbi/bk-dollar/out/poster.jpg"
+      src="renders/robbi/bk-dollar/out/film-720.mp4"></video>
+    <button id="unmute" class="unmute" type="button">Tap for sound</button>
+    <div class="bar">
+      <span class="t" id="clock">00:00 / 05:06</span>
+      <button id="start" type="button">Play film</button>
+      <span class="now" id="chap"></span>
+    </div>
+  </div>
+
+  <div class="save">
+    <a class="primary" href="renders/robbi/bk-dollar/out/film-phone.mp4" download="the-dollar-burger-phone.mp4">Download &middot; phone &middot; 10 MB</a>
+    <a class="ghost" href="renders/robbi/bk-dollar/out/film-720.mp4" download="the-dollar-burger-720p.mp4">720p &middot; 21 MB</a>
+    <a class="ghost" href="renders/robbi/bk-dollar/out/film.mp4" download="the-dollar-burger-1080p.mp4">Full HD master &middot; 84 MB</a>
+    <span class="hint">Tap a button to save the file. If the in-app preview blocks downloads, open this page in your browser with the open-in-new icon on the preview bar, then tap again. On iPhone you can also long-press the video and choose Save to Photos.</span>
+  </div>
+
+  <div class="grid">
+    <div>
+      <h2>Chapters</h2>
+      <ol class="ch" id="chapters"></ol>
+      <div class="stamp">AI reconstruction &middot; illustration</div>
+    </div>
+    <div>
+      <h2>The story</h2>
+      <p>In 2009 the cheapest sandwich on the menu was the most expensive thing
+      Burger King sold. A double cheeseburger at one dollar cost the people who
+      ran the restaurants more than a dollar to make. This film follows that
+      arithmetic from the drive-thru speaker to a courtroom in Miami, and to the
+      Buck Double that replaced it.</p>
+      <h2 style="margin-top:22px">How it was made</h2>
+      <p class="note">
+        <b>Engine:</b> RobbiSkill &mdash; an SVG scene engine that draws flat
+        vector sets, puppets, charts and hand-lettered cards frame by frame.<br>
+        <b>Script:</b> 116 narrated lines, one voice.<br>
+        <b>Voice:</b> Kokoro text-to-speech, one take per line, silence trimmed,
+        listened back with a speech recogniser to catch dropped words.<br>
+        <b>Score:</b> synthesized bed with procedural foley under the picture.<br>
+        <b>Picture:</b> 116 shots, 9,194 frames at 1920&times;1080, 30 fps.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <span>Money on Air TV &middot; The Dollar Burger</span>
+    <span><a href="renders/robbi/bk-dollar/out/film.mp4" download>Download the master (84 MB)</a>
+      &middot; Figures are illustrative reconstructions, not corporate records.</span>
+  </footer>
+</div>
+
+<script>
+const CH = [
+  { t:   0.0, name: "Cold open" },
+  { t:  47.3, name: "One dollar" },
+  { t: 108.9, name: "Forty dollars" },
+  { t: 157.0, name: "The owners went to court" },
+  { t: 176.6, name: "Two arguments" },
+  { t: 238.4, name: "A new sandwich" },
+  { t: 274.6, name: "The company is sold" },
+  { t: 292.5, name: "A price is a promise" }
+];
+const TOTAL = 306.46;
+
+const v = document.getElementById("film");
+const clock = document.getElementById("clock");
+const chap = document.getElementById("chap");
+const list = document.getElementById("chapters");
+const btn = document.getElementById("start");
+const un = document.getElementById("unmute");
+
+un.addEventListener("click", () => {
+  v.muted = false; v.volume = 1; un.hidden = true;
+  const p = v.play(); if (p && p.catch) p.catch(() => {});
+});
+
+const mmss = s => {
+  s = Math.max(0, Math.round(s || 0));
+  return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+};
+
+const items = CH.map((c, i) => {
+  const li = document.createElement("li");
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = '<span class="n">' + c.name + '</span><span class="at">' + mmss(c.t) + "</span>";
+  b.addEventListener("click", () => {
+    v.currentTime = c.t;
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+  });
+  li.appendChild(b); list.appendChild(li); return b;
+});
+
+function sync() {
+  const t = v.currentTime || 0;
+  clock.textContent = mmss(t) + " / " + mmss(TOTAL);
+  let k = 0;
+  CH.forEach((c, i) => { if (t + 0.2 >= c.t) k = i; });
+  chap.textContent = "· " + CH[k].name;
+  items.forEach((b, i) => b.setAttribute("aria-current", i === k ? "true" : "false"));
+}
+
+v.addEventListener("timeupdate", sync);
+v.addEventListener("play", () => btn.textContent = "Pause");
+v.addEventListener("pause", () => { if (!v.ended) btn.textContent = "Play film"; });
+v.addEventListener("ended", () => { btn.textContent = "Play again"; sync(); });
+
+btn.addEventListener("click", () => {
+  if (v.paused) {
+    if (v.ended) v.currentTime = 0;
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+  } else v.pause();
+});
+
+sync();
+</script>
+</body>
+</html>

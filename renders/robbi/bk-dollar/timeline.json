@@ -1,0 +1,6126 @@
+{
+ "fps": 30,
+ "audio": "audio-kokoro/voice.wav",
+ "music": "dark",
+ "cast": {
+  "boss": {
+   "skin": "#f1c9a0",
+   "suit": "#2f6b55",
+   "shirt": "#f4efe2",
+   "tie": "#e8b923",
+   "hair": "short",
+   "hair_col": "#2a1c12",
+   "glasses": true
+  },
+  "owner": {
+   "skin": "#c98f62",
+   "suit": "#8a5a2b",
+   "shirt": "#e8dcc0",
+   "hair": "curly",
+   "hair_col": "#2f1a0c",
+   "glasses": false
+  },
+  "customer": {
+   "skin": "#e8b98f",
+   "suit": "#3a3f6b",
+   "shirt": "#d9d3c4",
+   "hair": "flat",
+   "hair_col": "#4a2a12",
+   "glasses": false
+  }
+ },
+ "shots": [
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "fx": [
+    "bills"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 470,
+     "size": 300,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 1.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "ONE DOLLAR",
+     "x": 960,
+     "y": 760,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.458,
+   "id": "k01",
+   "lines": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "city",
+    "time": "dusk",
+    "landmark": "skyscraper"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 700,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "happy",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "fx": [
+    "dust"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "SINCE THE 1950s",
+     "x": 960,
+     "y": 170,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.711,
+   "id": "k02",
+   "lines": [
+    1,
+    1
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "BURGERS"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 1250,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "idle",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.05
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.18
+    }
+   ],
+   "tin": "whipL",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "RECESSION 1",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "hand",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.376,
+   "id": "k03",
+   "lines": [
+    2,
+    2
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "tin": "flash",
+   "layers": [],
+   "text": "NOT LIKE THIS",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.707,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.707,
+   "id": "k04",
+   "lines": [
+    3,
+    3
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "stage",
+    "spotX": 960
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 960,
+     "y": 990,
+     "s": 1.05,
+     "mood": "smug",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.4,
+     "x": 960,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "OCTOBER 2009",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 5.656,
+   "id": "k05",
+   "lines": [
+    4,
+    4
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night",
+    "calendar": "OCT 2009"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 760,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "worry",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 860,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 860,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "NO COUPON",
+     "x": 960,
+     "y": 150,
+     "size": 80,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "STORE PRICE",
+     "x": 170,
+     "y": 1010,
+     "size": 34,
+     "font": "sans",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 5,
+     "start": 0.45,
+     "in": "slideL",
+     "hud": true,
+     "align": "left"
+    }
+   ],
+   "duration": 2.888,
+   "id": "k06",
+   "lines": [
+    5,
+    5
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 1180,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "happy",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 980,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 980,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "grade": [
+    {
+     "color": "#ff5a2a",
+     "alpha": 0.16,
+     "a0": 0,
+     "a1": 0.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "ON THE MENU",
+     "x": 960,
+     "y": 150,
+     "size": 78,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.724,
+   "id": "k07",
+   "lines": [
+    6,
+    6
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 660,
+     "y": 470,
+     "size": 240,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 1.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "THE LOUDEST NUMBER",
+     "x": 960,
+     "y": 170,
+     "size": 72,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.73,
+   "id": "k08",
+   "lines": [
+    7,
+    7
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "trading",
+    "mood": "red"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 520,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "shock",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 590,
+     "z": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": 0.4,
+     "dur": 0.5,
+     "amp": 9
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "2009",
+     "x": 960,
+     "y": 160,
+     "size": 96,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.842,
+   "id": "k09",
+   "lines": [
+    8,
+    8
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "linechart",
+   "falling": true,
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "grade": [
+    {
+     "color": "#e0342c",
+     "alpha": 0.12,
+     "a0": 0,
+     "a1": 0.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE ECONOMY",
+     "x": 960,
+     "y": 150,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.383,
+   "id": "k10",
+   "lines": [
+    9,
+    9
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "living",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 700,
+     "y": 1010,
+     "s": 0.95,
+     "mood": "worry",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3.2,
+     "x": 900,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "EVERY DOLLAR COUNTS",
+     "x": 960,
+     "y": 150,
+     "size": 70,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.591,
+   "id": "k11",
+   "lines": [
+    10,
+    10
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "stage",
+    "spotX": 760
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 1250,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "idle",
+     "pose": "shrug",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "CHEAP",
+     "x": 760,
+     "y": 300,
+     "size": 120,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "stamp",
+     "text": "NOT A PROMOTION",
+     "x": 1250,
+     "y": 660,
+     "size": 62,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 2.307,
+   "id": "k12",
+   "lines": [
+    11,
+    11
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "dusk",
+    "sign": "VALUE MENU"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 640,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "idle",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 1000,
+     "y": 560,
+     "z": 1.06
+    },
+    {
+     "t": 3.2,
+     "x": 1000,
+     "y": 590,
+     "z": 1.2
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE WHOLE MENU",
+     "x": 960,
+     "y": 150,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.003,
+   "id": "k13",
+   "lines": [
+    12,
+    12
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.4,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "set": {
+    "kind": "map"
+   },
+   "layers": [
+    {
+     "kind": "pin",
+     "text": "McDONALD'S",
+     "x": 620,
+     "y": 560,
+     "start": 0.3
+    },
+    {
+     "kind": "pin",
+     "text": "WENDY'S",
+     "x": 1180,
+     "y": 470,
+     "start": 0.8
+    },
+    {
+     "kind": "text",
+     "text": "EVERY CHAIN",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.275,
+   "id": "k14",
+   "lines": [
+    13,
+    13
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "set": {
+    "kind": "map"
+   },
+   "layers": [
+    {
+     "kind": "pin",
+     "text": "BURGER KING",
+     "x": 900,
+     "y": 640,
+     "start": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "A DOLLAR MENU EACH",
+     "x": 960,
+     "y": 150,
+     "size": 70,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.776,
+   "id": "k15",
+   "lines": [
+    14,
+    14
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "set": {
+    "kind": "trading",
+    "mood": "red"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "CUT. CUT. CUT.",
+     "x": 960,
+     "y": 160,
+     "size": 78,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.192,
+   "id": "k16",
+   "lines": [
+    15,
+    15
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 1300,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "smug",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 940,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3.2,
+     "x": 940,
+     "y": 590,
+     "z": 1.18
+    }
+   ],
+   "tin": "whipR",
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "LOWER THAN ANYBODY",
+     "x": 960,
+     "y": 300,
+     "size": 66,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "OCT 2009",
+     "x": 170,
+     "y": 1010,
+     "size": 34,
+     "font": "sans",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 5,
+     "start": 0.45,
+     "in": "slideL",
+     "hud": true,
+     "align": "left"
+    }
+   ],
+   "duration": 2.708,
+   "id": "k17",
+   "lines": [
+    16,
+    16
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "tin": "flash",
+   "layers": [],
+   "text": "ONE DOLLAR",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.479,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.479,
+   "id": "k18",
+   "lines": [
+    17,
+    17
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "HERE IS THE STRANGE PART",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.847,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.847,
+   "id": "k19",
+   "lines": [
+    18,
+    18
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 640,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "angry",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "boss",
+     "x": 1280,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "smug",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "WHO SETS THE PRICE?",
+     "x": 960,
+     "y": 150,
+     "size": 72,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.557,
+   "id": "k20",
+   "lines": [
+    19,
+    19
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "FRANCHISE"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 960,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "happy",
+     "pose": "wave",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "ALMOST EVERY STORE",
+     "x": 960,
+     "y": 150,
+     "size": 70,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.915,
+   "id": "k21",
+   "lines": [
+    20,
+    20
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day",
+    "calendar": "20 YEARS"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "chars": [],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "FRANCHISE AGREEMENT",
+     "rows": [
+      {
+       "text": "Term: 20 years"
+      },
+      {
+       "text": "Renewal: by review"
+      },
+      {
+       "text": "Territory: one store"
+      }
+     ],
+     "x": 960,
+     "y": 500,
+     "w": 700,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 2.292,
+   "id": "k22",
+   "lines": [
+    21,
+    21
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "REMODEL"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "REMODELS",
+     "x": 960,
+     "y": 150,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.352,
+   "id": "k23",
+   "lines": [
+    22,
+    22
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "OPEN 24 H"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.06
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.18
+    }
+   ],
+   "tin": "whipL",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE HOURS",
+     "x": 960,
+     "y": 150,
+     "size": 76,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.899,
+   "id": "k24",
+   "lines": [
+    23,
+    23
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "vault",
+    "time": "night"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "fx": [
+    "bills",
+    "dust"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "APPROVED SUPPLIERS",
+     "x": 960,
+     "y": 150,
+     "size": 66,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.272,
+   "id": "k25",
+   "lines": [
+    24,
+    24
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "fx": [
+    "bills"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "EVERY LINE COSTS MONEY",
+     "x": 960,
+     "y": 170,
+     "size": 68,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.18,
+   "id": "k26",
+   "lines": [
+    25,
+    25
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 700,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "worry",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "NOT NEGOTIABLE",
+     "x": 960,
+     "y": 300,
+     "size": 68,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 3.133,
+   "id": "k27",
+   "lines": [
+    26,
+    26
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "living",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 800,
+     "y": 1010,
+     "s": 0.95,
+     "mood": "idle",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "customer",
+     "x": 1220,
+     "y": 1010,
+     "s": 0.8,
+     "mood": "happy",
+     "pose": "clap",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 980,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3.2,
+     "x": 980,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "grade": [
+    {
+     "color": "#ffb347",
+     "alpha": 0.14,
+     "a0": 0,
+     "a1": 0.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "A FAMILY BUSINESS",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.82,
+   "id": "k28",
+   "lines": [
+    27,
+    27
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "HIRING"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 620,
+     "y": 1000,
+     "s": 0.85,
+     "mood": "happy",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THEY HIRE THE CREW",
+     "x": 960,
+     "y": 150,
+     "size": 70,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.646,
+   "id": "k29",
+   "lines": [
+    28,
+    28
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "vault",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.02
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THEY BUY THE BEEF",
+     "x": 960,
+     "y": 150,
+     "size": 72,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.595,
+   "id": "k30",
+   "lines": [
+    29,
+    29
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "MONTHLY BILL",
+     "rows": [
+      {
+       "text": "Electricity",
+       "gray": true
+      },
+      {
+       "text": "Gas",
+       "gray": true
+      },
+      {
+       "text": "Wages",
+       "gray": true
+      }
+     ],
+     "x": 960,
+     "y": 470,
+     "w": 640,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 2.033,
+   "id": "k31",
+   "lines": [
+    30,
+    30
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 1260,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "smug",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "AND THEY PAY FOR THE NAME",
+     "x": 960,
+     "y": 150,
+     "size": 66,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.371,
+   "id": "k32",
+   "lines": [
+    31,
+    31
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 660,
+     "y": 470,
+     "size": 200,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 4.5,
+      "fmt": "plain",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "ROYALTY, EVERY SALE",
+     "x": 960,
+     "y": 800,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.14,
+   "id": "k33",
+   "lines": [
+    32,
+    32
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "tin": "whipL",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 660,
+     "y": 470,
+     "size": 200,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 4.0,
+      "fmt": "plain",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "THE AD FUND",
+     "x": 960,
+     "y": 800,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.875,
+   "id": "k34",
+   "lines": [
+    33,
+    33
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "RENT, IF THEY OWN THE LAND",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "LEASE",
+     "x": 170,
+     "y": 1010,
+     "size": 34,
+     "font": "sans",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 5,
+     "start": 0.45,
+     "in": "slideL",
+     "hud": true,
+     "align": "left"
+    }
+   ],
+   "duration": 2.574,
+   "id": "k35",
+   "lines": [
+    34,
+    34
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 600,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "smug",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "owner",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "panic",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "$1.00",
+     "x": 960,
+     "y": 300,
+     "size": 150,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "ADVERTISED",
+     "x": 170,
+     "y": 1010,
+     "size": 34,
+     "font": "sans",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 5,
+     "start": 0.45,
+     "in": "slideL",
+     "hud": true,
+     "align": "left"
+    }
+   ],
+   "duration": 3.59,
+   "id": "k36",
+   "lines": [
+    35,
+    35
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 760,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "shock",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 860,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 860,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE PROMISE IS SOMEONE ELSE'S",
+     "x": 960,
+     "y": 150,
+     "size": 58,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.718,
+   "id": "k37",
+   "lines": [
+    36,
+    36
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 640,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "sad",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "grade": [
+    {
+     "color": "#e0342c",
+     "alpha": 0.18,
+     "a0": 0,
+     "a1": 0.18
+    }
+   ],
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "AND THEY KEEP IT",
+     "x": 960,
+     "y": 300,
+     "size": 68,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 2.146,
+   "id": "k38",
+   "lines": [
+    37,
+    37
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "shake": [
+    {
+     "at": 0.9,
+     "dur": 0.4,
+     "amp": 7
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 280,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 0.1,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "A DIME OR MORE, PER BURGER",
+     "x": 960,
+     "y": 760,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.263,
+   "id": "k39",
+   "lines": [
+    38,
+    38
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 260,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 400,
+      "fmt": "plain",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "BURGERS, ONE SATURDAY",
+     "x": 960,
+     "y": 760,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.596,
+   "id": "k40",
+   "lines": [
+    39,
+    39
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "grade": [
+    {
+     "color": "#e0342c",
+     "alpha": 0.1,
+     "a0": 0,
+     "a1": 0.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 260,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 40,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "LOST BY CLOSING TIME",
+     "x": 960,
+     "y": 760,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.324,
+   "id": "k41",
+   "lines": [
+    40,
+    40
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "FORTY DOLLARS IS NOT A DISASTER",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.86,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.86,
+   "id": "k42",
+   "lines": [
+    41,
+    41
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "SATURDAY"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "IT IS ONE SATURDAY",
+     "x": 960,
+     "y": 150,
+     "size": 72,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.615,
+   "id": "k43",
+   "lines": [
+    42,
+    42
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "dusk",
+    "sign": "SATURDAY"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.06
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.2
+    }
+   ],
+   "tin": "whipR",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "IT IS EVERY SATURDAY",
+     "x": 960,
+     "y": 150,
+     "size": 72,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.988,
+   "id": "k44",
+   "lines": [
+    43,
+    43
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "DRIVE-THRU"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 520,
+     "y": 1000,
+     "s": 0.8,
+     "mood": "idle",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "customer",
+     "x": 1500,
+     "y": 1000,
+     "s": 0.8,
+     "mood": "idle",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "crowd": {
+    "x0": 700,
+    "y0": 990,
+    "dx": 120,
+    "dy": 0,
+    "cols": 4,
+    "rows": 1,
+    "s": 0.62,
+    "char": "customer"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE LINE KEEPS MOVING",
+     "x": 960,
+     "y": 150,
+     "size": 66,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.938,
+   "id": "k45",
+   "lines": [
+    44,
+    44
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "DRIVE-THRU"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": 0.5,
+     "dur": 0.6,
+     "amp": 6
+    }
+   ],
+   "tin": "whipL",
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "BUSIER = WORSE",
+     "x": 960,
+     "y": 300,
+     "size": 72,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 3.176,
+   "id": "k46",
+   "lines": [
+    45,
+    45
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "fx": [
+    "sparks"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 430,
+     "size": 300,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 100,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "THE BUSIER, THE DEEPER",
+     "x": 960,
+     "y": 760,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.802,
+   "id": "k47",
+   "lines": [
+    46,
+    46
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "SO WHY ADVERTISE IT AT ALL?",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.161,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.161,
+   "id": "k48",
+   "lines": [
+    47,
+    47
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 960,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "smug",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.4,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE BURGER IS NOT THE BUSINESS",
+     "x": 960,
+     "y": 150,
+     "size": 56,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.643,
+   "id": "k49",
+   "lines": [
+    48,
+    48
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "OPEN"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE BURGER IS THE DOOR",
+     "x": 960,
+     "y": 150,
+     "size": 68,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.885,
+   "id": "k50",
+   "lines": [
+    49,
+    49
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "dusk",
+    "sign": "$1.00"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE DOOR IS CHEAP",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.57,
+   "id": "k51",
+   "lines": [
+    50,
+    50
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "SECONDS"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.18
+    }
+   ],
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.8,
+     "mood": "idle",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "A DRIVE-THRU IS A MACHINE",
+     "x": 960,
+     "y": 150,
+     "size": 60,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.015,
+   "id": "k52",
+   "lines": [
+    51,
+    51
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "triptych",
+   "panels": [
+    {
+     "set": {
+      "kind": "street",
+      "time": "day",
+      "sign": "WINDOW 1"
+     },
+     "k": 1.05
+    },
+    {
+     "set": {
+      "kind": "street",
+      "time": "day",
+      "sign": "WINDOW 2"
+     },
+     "k": 1.1
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "EVERY CAR, IN SECONDS",
+     "x": 960,
+     "y": 960,
+     "size": 54,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.137,
+   "id": "k53",
+   "lines": [
+    52,
+    52
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "vault",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "fx": [
+    "bills",
+    "dust"
+   ],
+   "grade": [
+    {
+     "color": "#f4c64a",
+     "alpha": 0.16,
+     "a0": 0,
+     "a1": 0.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "WHAT IS BEHIND IT IS NOT",
+     "x": 960,
+     "y": 150,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.146,
+   "id": "k54",
+   "lines": [
+    53,
+    53
+   ]
+  },
+  {
+   "type": "triptych",
+   "panels": [
+    {
+     "set": {
+      "kind": "street",
+      "time": "day",
+      "sign": "FRIES"
+     },
+     "k": 1.0
+    },
+    {
+     "set": {
+      "kind": "street",
+      "time": "day",
+      "sign": "DRINK"
+     },
+     "k": 1.0
+    },
+    {
+     "set": {
+      "kind": "street",
+      "time": "day",
+      "sign": "SECOND"
+     },
+     "k": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 570,
+     "z": 1.05
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "FRIES. A DRINK. A SECOND SANDWICH.",
+     "x": 960,
+     "y": 950,
+     "size": 46,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.765,
+   "id": "k55",
+   "lines": [
+    54,
+    54
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 240,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 3.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "THE TRAY IS WHERE THE MONEY IS",
+     "x": 960,
+     "y": 770,
+     "size": 60,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.267,
+   "id": "k56",
+   "lines": [
+    55,
+    55
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 560,
+     "y": 470,
+     "size": 150,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 1.0,
+      "to": 1.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "",
+     "x": 1360,
+     "y": 470,
+     "size": 150,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 2.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "A DOLLAR BURGER",
+     "x": 560,
+     "y": 700,
+     "size": 44,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "A TWO DOLLAR DRINK",
+     "x": 1360,
+     "y": 700,
+     "size": 44,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.766,
+   "id": "k57",
+   "lines": [
+    56,
+    56
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "grade": [
+    {
+     "color": "#f4c64a",
+     "alpha": 0.14,
+     "a0": 0,
+     "a1": 0.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 250,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 3.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "WITH A REAL MARGIN",
+     "x": 960,
+     "y": 770,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.938,
+   "id": "k58",
+   "lines": [
+    57,
+    57
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 700,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "grin",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "owner",
+     "x": 1260,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "worry",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THAT WAS THE BET",
+     "x": 960,
+     "y": 150,
+     "size": 78,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.477,
+   "id": "k59",
+   "lines": [
+    58,
+    58
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "stage",
+    "spotX": 760
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "smug",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "SELL THE CHEAP THING",
+     "x": 760,
+     "y": 200,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.613,
+   "id": "k60",
+   "lines": [
+    59,
+    59
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "stage",
+    "spotX": 960
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 960,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "happy",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "HOPE THEY BUY THE REST",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.298,
+   "id": "k61",
+   "lines": [
+    60,
+    60
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "DRIVE-THRU"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "HOPE THE LINE MOVES",
+     "x": 960,
+     "y": 150,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.019,
+   "id": "k62",
+   "lines": [
+    61,
+    61
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "tin": "flash",
+   "layers": [],
+   "text": "HOPE IS NOT A BUSINESS PLAN",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.215,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.215,
+   "id": "k63",
+   "lines": [
+    62,
+    62
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night",
+    "calendar": "NOV 10 2009"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "tin": "fog",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "NOVEMBER 10, 2009",
+     "x": 960,
+     "y": 150,
+     "size": 72,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.899,
+   "id": "k64",
+   "lines": [
+    63,
+    63
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "THE OWNERS WENT TO COURT",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.746,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.746,
+   "id": "k65",
+   "lines": [
+    64,
+    64
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 580,
+     "z": 1.1
+    }
+   ],
+   "set": {
+    "kind": "capitol",
+    "time": "day"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "A CLASS ACTION",
+     "x": 960,
+     "y": 150,
+     "size": 74,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.223,
+   "id": "k66",
+   "lines": [
+    65,
+    65
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 550,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 580,
+     "z": 1.16
+    }
+   ],
+   "tin": "whipR",
+   "set": {
+    "kind": "capitol",
+    "time": "dusk"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "FOR OWNERS ACROSS THE COUNTRY",
+     "x": 960,
+     "y": 150,
+     "size": 54,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.759,
+   "id": "k67",
+   "lines": [
+    66,
+    66
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "cam": [
+    {
+     "t": 0,
+     "x": 980,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 980,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "map"
+   },
+   "layers": [
+    {
+     "kind": "pin",
+     "text": "MIAMI",
+     "x": 980,
+     "y": 620,
+     "start": 0.2
+    },
+    {
+     "kind": "text",
+     "text": "FEDERAL COURT, MIAMI",
+     "x": 960,
+     "y": 150,
+     "size": 66,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.547,
+   "id": "k68",
+   "lines": [
+    67,
+    67
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "UNITED STATES DISTRICT COURT",
+     "rows": [
+      {
+       "text": "Case 1:09-cv-23435"
+      },
+      {
+       "text": "Southern District of Florida"
+      },
+      {
+       "text": "Filed: November 10, 2009"
+      }
+     ],
+     "x": 960,
+     "y": 500,
+     "w": 760,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 3.173,
+   "id": "k69",
+   "lines": [
+    68,
+    68
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "TWO ARGUMENTS",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3.421,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 3.421,
+   "id": "k70",
+   "lines": [
+    69,
+    69
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 900,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "angry",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "1. YOU CANNOT SET OUR PRICES",
+     "x": 960,
+     "y": 180,
+     "size": 56,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.132,
+   "id": "k71",
+   "lines": [
+    70,
+    70
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 900,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "angry",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "tin": "whipL",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "2. YOU CANNOT FORCE A LOSS",
+     "x": 960,
+     "y": 180,
+     "size": 56,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.533,
+   "id": "k72",
+   "lines": [
+    71,
+    71
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 520,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "angry",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "BAD FAITH",
+     "x": 1280,
+     "y": 300,
+     "size": 78,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "AND THEN HAND US THE BILL",
+     "x": 700,
+     "y": 780,
+     "size": 48,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.701,
+   "id": "k73",
+   "lines": [
+    72,
+    72
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "THE COMPANY DISAGREED",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.936,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.936,
+   "id": "k74",
+   "lines": [
+    73,
+    73
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "FRANCHISE AGREEMENT",
+     "rows": [
+      {
+       "text": "A contract",
+       "hl": true
+      },
+      {
+       "text": "Signed by both sides",
+       "gray": true
+      }
+     ],
+     "x": 960,
+     "y": 500,
+     "w": 700,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 2.208,
+   "id": "k75",
+   "lines": [
+    74,
+    74
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 960,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "smug",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE CONTRACT SAYS WHAT THE BRAND MAY DO",
+     "x": 960,
+     "y": 150,
+     "size": 46,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.779,
+   "id": "k76",
+   "lines": [
+    75,
+    75
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 760,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "sad",
+     "pose": "think",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "grade": [
+    {
+     "color": "#e0342c",
+     "alpha": 0.14,
+     "a0": 0,
+     "a1": 0.14
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "USED AGAINST THEM",
+     "x": 960,
+     "y": 200,
+     "size": 76,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.642,
+   "id": "k77",
+   "lines": [
+    76,
+    76
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day",
+    "calendar": "MAY 2010"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "tin": "fog",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "MAY 2010",
+     "x": 960,
+     "y": 150,
+     "size": 80,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.029,
+   "id": "k78",
+   "lines": [
+    77,
+    77
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "ORDER ON MOTION TO DISMISS",
+     "rows": [
+      {
+       "text": "The agreement gives the power"
+      },
+      {
+       "text": "to set a maximum price",
+       "hl": true
+      },
+      {
+       "text": "for value menu items"
+      }
+     ],
+     "x": 960,
+     "y": 490,
+     "w": 800,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 3.599,
+   "id": "k79",
+   "lines": [
+    78,
+    78
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.02
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE JUDGE READ THE CONTRACT",
+     "x": 960,
+     "y": 150,
+     "size": 60,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.199,
+   "id": "k80",
+   "lines": [
+    79,
+    79
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "capitol",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "SECTION 5",
+     "x": 960,
+     "y": 170,
+     "size": 96,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.264,
+   "id": "k81",
+   "lines": [
+    80,
+    80
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "BELOW COST IS ALLOWED",
+     "x": 960,
+     "y": 300,
+     "size": 58,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 3.797,
+   "id": "k82",
+   "lines": [
+    81,
+    81
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "EVEN IF THAT PRICE WAS BELOW COST",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.466,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.466,
+   "id": "k83",
+   "lines": [
+    82,
+    82
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "night",
+    "calendar": "NOV 19 2010"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "shake": [
+    {
+     "at": 0.6,
+     "dur": 0.5,
+     "amp": 10
+    }
+   ],
+   "tin": "flash",
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "DISMISSED",
+     "x": 960,
+     "y": 480,
+     "size": 120,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 4.218,
+   "id": "k84",
+   "lines": [
+    83,
+    83
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 760,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "sad",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE OWNERS LOST",
+     "x": 960,
+     "y": 200,
+     "size": 78,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.091,
+   "id": "k85",
+   "lines": [
+    84,
+    84
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.29"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.18
+    }
+   ],
+   "tin": "whipR",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "BUT THE PRICE HAD MOVED",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.226,
+   "id": "k86",
+   "lines": [
+    85,
+    85
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 450,
+     "size": 240,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 1.0,
+      "to": 1.29,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "APRIL 2010: THE CAP MOVED",
+     "x": 960,
+     "y": 760,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.714,
+   "id": "k87",
+   "lines": [
+    86,
+    86
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "$1.29"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE MAXIMUM BECAME $1.29",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 640,
+     "size": 170,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.5,
+     "hud": true,
+     "counter": {
+      "from": 1.0,
+      "to": 1.29,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.2,
+      "at": 0.5
+     }
+    }
+   ],
+   "duration": 2.889,
+   "id": "k88",
+   "lines": [
+    87,
+    87
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "AND A NEW SANDWICH APPEARED",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.607,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.607,
+   "id": "k89",
+   "lines": [
+    88,
+    88
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "stage",
+    "spotX": 960
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 1320,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "grin",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.12
+    }
+   ],
+   "fx": [
+    "confetti"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "THE BUCK DOUBLE",
+     "x": 960,
+     "y": 200,
+     "size": 90,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.421,
+   "id": "k90",
+   "lines": [
+    89,
+    89
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "ONE SLICE, NOT TWO",
+     "x": 960,
+     "y": 220,
+     "size": 70,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 560,
+     "size": 200,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 2,
+      "to": 1,
+      "fmt": "plain",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    }
+   ],
+   "duration": 3.13,
+   "id": "k91",
+   "lines": [
+    90,
+    90
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "SAME PRICE. FEWER INGREDIENTS.",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.389,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.389,
+   "id": "k92",
+   "lines": [
+    91,
+    91
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "day",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.85,
+     "mood": "happy",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "ONE DOLLAR",
+     "x": 960,
+     "y": 160,
+     "size": 100,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.32,
+   "id": "k93",
+   "lines": [
+    92,
+    92
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 2.8,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 460,
+     "size": 280,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 1.0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    }
+   ],
+   "duration": 1.331,
+   "id": "k94",
+   "lines": [
+    93,
+    93
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "THE NUMBER HAD NOT CHANGED",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.968,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.968,
+   "id": "k95",
+   "lines": [
+    94,
+    94
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "tin": "flash",
+   "layers": [],
+   "text": "THE SANDWICH HAD",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.633,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.633,
+   "id": "k96",
+   "lines": [
+    95,
+    95
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day",
+    "calendar": "APR 2011"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "tin": "fog",
+   "layers": [
+    {
+     "kind": "text",
+     "text": "APRIL 2011",
+     "x": 960,
+     "y": 150,
+     "size": 82,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.708,
+   "id": "k97",
+   "lines": [
+    96,
+    96
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "office",
+    "time": "day"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 570,
+     "z": 1.08
+    }
+   ],
+   "layers": [
+    {
+     "kind": "doc",
+     "header": "SETTLEMENT",
+     "rows": [
+      {
+       "text": "New value-menu policy",
+       "hl": true
+      },
+      {
+       "text": "Franchisee vote on items"
+      },
+      {
+       "text": "Case dismissed"
+      }
+     ],
+     "x": 960,
+     "y": 490,
+     "w": 760,
+     "start": 0.35,
+     "cps": 70,
+     "hud": true,
+     "in": "drop"
+    }
+   ],
+   "duration": 1.799,
+   "id": "k98",
+   "lines": [
+    97,
+    97
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "THE PROCESS CHANGED",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3.677,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 3.677,
+   "id": "k99",
+   "lines": [
+    98,
+    98
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 640,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "idle",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    },
+    {
+     "puppet": "owner",
+     "x": 1280,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "idle",
+     "pose": "point",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "crowd": {
+    "x0": 860,
+    "y0": 1030,
+    "dx": 90,
+    "dy": 0,
+    "cols": 4,
+    "rows": 1,
+    "s": 0.55,
+    "char": "owner"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.1
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "day"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "A VOTE ON THE VALUE MENU",
+     "x": 960,
+     "y": 150,
+     "size": 60,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.199,
+   "id": "k100",
+   "lines": [
+    99,
+    99
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 760,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "happy",
+     "pose": "clap",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 2.8,
+     "x": 900,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "stamp",
+     "text": "A VOICE IN THE ROOM",
+     "x": 960,
+     "y": 300,
+     "size": 62,
+     "color": "#e0342c",
+     "start": 0.55,
+     "in": "stamp",
+     "rot": -6,
+     "hud": true
+    }
+   ],
+   "duration": 2.448,
+   "id": "k101",
+   "lines": [
+    100,
+    100
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "city",
+    "time": "night",
+    "landmark": "skyscraper"
+   },
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "smug",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 580,
+     "z": 1.12
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "NEW OWNERS. SAME CONTRACTS.",
+     "x": 960,
+     "y": 150,
+     "size": 58,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 3.567,
+   "id": "k102",
+   "lines": [
+    101,
+    101
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "2010: THE COMPANY WAS SOLD",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.141,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.141,
+   "id": "k103",
+   "lines": [
+    102,
+    102
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "boss",
+     "x": 960,
+     "y": 1000,
+     "s": 1.0,
+     "mood": "grin",
+     "pose": "present",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "A PRIVATE EQUITY FIRM",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.67,
+   "id": "k104",
+   "lines": [
+    103,
+    103
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "city",
+    "time": "night",
+    "landmark": "tower"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 580,
+     "z": 1.14
+    }
+   ],
+   "fx": [
+    "dust",
+    "bokeh"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "CHANGED HANDS",
+     "x": 170,
+     "y": 1010,
+     "size": 34,
+     "font": "sans",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 5,
+     "start": 0.45,
+     "in": "slideL",
+     "hud": true,
+     "align": "left"
+    }
+   ],
+   "duration": 2.698,
+   "id": "k105",
+   "lines": [
+    104,
+    104
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "vault",
+    "time": "night"
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.1
+    }
+   ],
+   "fx": [
+    "bills",
+    "dust"
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "BOUGHT IN 2010",
+     "x": 960,
+     "y": 160,
+     "size": 78,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 4.15,
+   "id": "k106",
+   "lines": [
+    105,
+    105
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 700,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "worry",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.1
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "SAME CONTRACTS",
+     "x": 960,
+     "y": 160,
+     "size": 86,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.238,
+   "id": "k107",
+   "lines": [
+    106,
+    106
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "customer",
+     "x": 600,
+     "y": 1000,
+     "s": 0.9,
+     "mood": "happy",
+     "pose": "walk",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.0
+    },
+    {
+     "t": 3.2,
+     "x": 960,
+     "y": 590,
+     "z": 1.14
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "NEXT TIME A NUMBER LOOKS TOO GOOD",
+     "x": 960,
+     "y": 150,
+     "size": 50,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.751,
+   "id": "k108",
+   "lines": [
+    107,
+    107
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "scene",
+   "set": {
+    "kind": "street",
+    "time": "night",
+    "sign": "$1.00"
+   },
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 1300,
+     "y": 1000,
+     "s": 0.95,
+     "mood": "sad",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 900,
+     "y": 560,
+     "z": 1.04
+    },
+    {
+     "t": 3,
+     "x": 900,
+     "y": 590,
+     "z": 1.16
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "LOOK WHO IS BEHIND IT",
+     "x": 960,
+     "y": 150,
+     "size": 62,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.246,
+   "id": "k109",
+   "lines": [
+    108,
+    108
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "A PRICE IS NEVER JUST A PRICE",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.357,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.357,
+   "id": "k110",
+   "lines": [
+    109,
+    109
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "EVERY DISCOUNT IS A TRANSFER",
+     "x": 960,
+     "y": 220,
+     "size": 56,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    },
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 560,
+     "size": 200,
+     "font": "brush",
+     "color": "#e0342c",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 1.0,
+      "to": 0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    }
+   ],
+   "duration": 2.186,
+   "id": "k111",
+   "lines": [
+    110,
+    110
+   ]
+  },
+  {
+   "type": "scene",
+   "chars": [
+    {
+     "puppet": "owner",
+     "x": 960,
+     "y": 1000,
+     "s": 1.05,
+     "mood": "sad",
+     "pose": "idle",
+     "talk": true,
+     "enter": "bottom"
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 560,
+     "z": 1.02
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 590,
+     "z": 1.12
+    }
+   ],
+   "set": {
+    "kind": "boardroom",
+    "time": "night"
+   },
+   "layers": [
+    {
+     "kind": "text",
+     "text": "SOMEONE SIGNS FOR IT",
+     "x": 960,
+     "y": 150,
+     "size": 64,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 1.681,
+   "id": "k112",
+   "lines": [
+    111,
+    111
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "IT IS A PROMISE SOMEBODY KEEPS",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 2.421,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 2.421,
+   "id": "k113",
+   "lines": [
+    112,
+    112
+   ]
+  },
+  {
+   "type": "numbers",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 540,
+     "z": 1.0
+    },
+    {
+     "t": 3,
+     "x": 960,
+     "y": 570,
+     "z": 1.06
+    }
+   ],
+   "layers": [
+    {
+     "kind": "text",
+     "text": "",
+     "x": 960,
+     "y": 460,
+     "size": 260,
+     "font": "brush",
+     "color": "#f4c64a",
+     "stroke": "#1a1206",
+     "sw": 12,
+     "start": 0.4,
+     "hud": true,
+     "counter": {
+      "from": 0,
+      "to": 0,
+      "fmt": "cur",
+      "dec": 2,
+      "dur": 1.4,
+      "at": 0.4
+     }
+    },
+    {
+     "kind": "text",
+     "text": "WHAT IT REALLY COSTS",
+     "x": 960,
+     "y": 760,
+     "size": 58,
+     "font": "brush",
+     "color": "#f4efe2",
+     "stroke": "#1a1206",
+     "sw": 8,
+     "start": 0.3,
+     "in": "pop",
+     "hud": true
+    }
+   ],
+   "duration": 2.85,
+   "id": "k114",
+   "lines": [
+    113,
+    113
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "layers": [],
+   "text": "NOT A DOLLAR",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.47,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.47,
+   "id": "k115",
+   "lines": [
+    114,
+    114
+   ]
+  },
+  {
+   "type": "card",
+   "by": "word",
+   "tin": "flash",
+   "layers": [],
+   "text": "A DEAL",
+   "cam": [
+    {
+     "t": 0,
+     "x": 960,
+     "y": 550,
+     "z": 1.0
+    },
+    {
+     "t": 1.799,
+     "x": 960,
+     "y": 580,
+     "z": 1.06
+    }
+   ],
+   "duration": 1.049,
+   "id": "k116",
+   "lines": [
+    115,
+    115
+   ]
+  }
+ ],
+ "soundtrack": "audio/soundtrack.wav"
+}

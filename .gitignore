@@ -1,0 +1,13 @@
+# build output and caches
+renders/**/.render_cache/
+renders/**/node_modules/
+renders/**/.venv/
+renders/**/__pycache__/
+renders/**/review/
+renders/robbi/bk-dollar/audio/
+renders/robbi/bk-dollar/audio-kokoro/
+renders/robbi/bk-dollar/lines.json
+renders/robbi/bk-dollar/stills/
+renders/src/
+.mlai/
+renders/robbi/bk-dollar/out/draft.mp4
